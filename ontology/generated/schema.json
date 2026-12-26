@@ -648,7 +648,14 @@
       "description": "",
       "properties": {
         "concern_kind": {
-          "$ref": "#/$defs/ConcernKind"
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ConcernKind"
+            },
+            {
+              "type": "null"
+            }
+          ]
         },
         "concern_text": {
           "type": [
@@ -1022,7 +1029,14 @@
           ]
         },
         "research_state": {
-          "$ref": "#/$defs/ResearchState"
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ResearchState"
+            },
+            {
+              "type": "null"
+            }
+          ]
         },
         "sources": {
           "items": {
@@ -1042,10 +1056,24 @@
       "description": "Shadow canonical logical intake group with independent optional anchors.",
       "properties": {
         "circadian_anchor": {
-          "$ref": "#/$defs/CircadianAnchor"
+          "anyOf": [
+            {
+              "$ref": "#/$defs/CircadianAnchor"
+            },
+            {
+              "type": "null"
+            }
+          ]
         },
         "exercise_anchor": {
-          "$ref": "#/$defs/ExerciseAnchor"
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ExerciseAnchor"
+            },
+            {
+              "type": "null"
+            }
+          ]
         },
         "id": {
           "pattern": "^[a-z][a-z0-9_:-]*$",
@@ -1058,7 +1086,14 @@
           ]
         },
         "meal_context": {
-          "$ref": "#/$defs/MealContext"
+          "anyOf": [
+            {
+              "$ref": "#/$defs/MealContext"
+            },
+            {
+              "type": "null"
+            }
+          ]
         },
         "order": {
           "minimum": 1,
@@ -1505,7 +1540,14 @@
           ]
         },
         "use_pattern": {
-          "$ref": "#/$defs/ProductUsePattern"
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ProductUsePattern"
+            },
+            {
+              "type": "null"
+            }
+          ]
         }
       },
       "required": [
@@ -1559,7 +1601,14 @@
           ]
         },
         "use_pattern": {
-          "$ref": "#/$defs/ProductUsePattern"
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ProductUsePattern"
+            },
+            {
+              "type": "null"
+            }
+          ]
         }
       },
       "required": [
@@ -1780,7 +1829,14 @@
           "$ref": "#/$defs/RelationType"
         },
         "research_state": {
-          "$ref": "#/$defs/ResearchState"
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ResearchState"
+            },
+            {
+              "type": "null"
+            }
+          ]
         },
         "semantic_family": {
           "$ref": "#/$defs/RelationSemanticFamily"
@@ -2358,7 +2414,14 @@
       "description": "",
       "properties": {
         "circadian_anchor": {
-          "$ref": "#/$defs/CircadianAnchor"
+          "anyOf": [
+            {
+              "$ref": "#/$defs/CircadianAnchor"
+            },
+            {
+              "type": "null"
+            }
+          ]
         },
         "description": {
           "type": [
@@ -2367,7 +2430,14 @@
           ]
         },
         "exercise_anchor": {
-          "$ref": "#/$defs/ExerciseAnchor"
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ExerciseAnchor"
+            },
+            {
+              "type": "null"
+            }
+          ]
         },
         "id": {
           "type": "string"
@@ -2376,7 +2446,14 @@
           "type": "string"
         },
         "meal_context": {
-          "$ref": "#/$defs/MealContext"
+          "anyOf": [
+            {
+              "$ref": "#/$defs/MealContext"
+            },
+            {
+              "type": "null"
+            }
+          ]
         },
         "order": {
           "minimum": 1,
@@ -2733,7 +2810,7 @@
   "$id": "https://j2h4u.github.io/supp-slotter/ontology/v1/generated/schema.json",
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "additionalProperties": true,
-  "metamodel_version": "1.11.0",
+  "metamodel_version": "1.12.0",
   "title": "supp_slotter",
   "type": "object",
   "version": null
