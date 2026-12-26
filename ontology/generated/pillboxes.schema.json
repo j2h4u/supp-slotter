@@ -16,17 +16,38 @@
             "additionalProperties": false,
             "properties": {
               "circadian_anchor": {
-                "$ref": "#/$defs/CircadianAnchor"
+                "anyOf": [
+                  {
+                    "$ref": "#/$defs/CircadianAnchor"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
               },
               "exercise_anchor": {
-                "$ref": "#/$defs/ExerciseAnchor"
+                "anyOf": [
+                  {
+                    "$ref": "#/$defs/ExerciseAnchor"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
               },
               "label": {
                 "minLength": 1,
                 "type": "string"
               },
               "meal_context": {
-                "$ref": "#/$defs/MealContext"
+                "anyOf": [
+                  {
+                    "$ref": "#/$defs/MealContext"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
               },
               "order": {
                 "minimum": 1,
